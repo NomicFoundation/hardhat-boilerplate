@@ -6,7 +6,7 @@ async function leverageAssets() {
     const token = await ethers.getContractAt("0xb435F81f710a77F7Ad78e17D2756dE3240F643cE", tokenAddress);
     
     // Approve the token for trading
-    await token.approve("https://etherscan.io/address/0xd24400ae8bfebb18ca49be86258a3c749cf46853", amountToLeverage);
+    await token.approve("https://etherscan.io/address/0xd24400ae8bfebb18ca49be86258a3c749cf46853", amountToLeverage "10000000");
     
     // Execute the trade (swap)
     const tx = await exchange.swapExactTokensForTokens(
