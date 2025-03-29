@@ -9,25 +9,25 @@ module.exports = {
     solidity: "0.8.20", // Specify your Solidity version
     networks: {
         hardhat: {
-            chainId: 137, // Set Hardhat chain ID to 0x89
+            chainId: 0x89, // Set Hardhat chain ID to 0x89
         },
         localhost: {
             url: "http://127.0.0.1:8545", // Default localhost URL
             chainId: 137, // Set localhost chain ID to 137
         },
         optimism: {
-            url: "https://optimism-mainnet.infura.io/v3/YOUR_INFURA_PROJECT_ID", // Replace with your Infura project ID
-            accounts: { mnemonic: "YOUR_MNEMONIC" }, // Use your mnemonic or private key
+            url: "https://optimism-mainnet.infura.io/v3/secrets.YOUR_INFURA_PROJECT_ID", // Replace with your Infura project ID
+            accounts: { mnemonic: "secrets.YOUR_MNEMONIC" }, // Use your mnemonic or private key
             chainId: 10, // Optimism Mainnet chain ID
         },
         arbitrum: {
             url: "https://arb1.arbitrum.io/rpc", // Arbitrum Mainnet RPC URL
-            accounts: { mnemonic: "YOUR_MNEMONIC" }, // Use your mnemonic or private key
+            accounts: { mnemonic: "secrets.YOUR_MNEMONIC" }, // Use your mnemonic or private key
             chainId: 42161, // Arbitrum Mainnet chain ID
         },
         starknet: {
-            url: "https://starknet-mainnet.infura.io/v3/YOUR_INFURA_PROJECT_ID", // Replace with your Infura project ID
-            accounts: { mnemonic: "YOUR_MNEMONIC" }, // Use your mnemonic or private key
+            url: "https://starknet-mainnet.infura.io/v3/secrets.YOUR_INFURA_PROJECT_ID", // Replace with your Infura project ID
+            accounts: { mnemonic: "secrets.YOUR_MNEMONIC" }, // Use your mnemonic or private key
             chainId: 514, // Example chain ID for StarkNet (replace with actual if needed)
         },
     },
